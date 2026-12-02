@@ -1,57 +1,57 @@
 {
-  "diperbarui": "2026-12-01T10:56:36Z",
-  "tanggal_data": "2026-11-30",
-  "bar_dibuang_belum_final": "2026-12-01",
+  "diperbarui": "2026-12-02T17:29:30Z",
+  "tanggal_data": "2026-12-01",
+  "bar_dibuang_belum_final": "2026-12-02",
   "bar_ditambal_dari_data_per_jam": null,
-  "sesi_final_terakhir": "2026-11-30",
+  "sesi_final_terakhir": "2026-12-01",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
   "jumlah_emiten": 1517,
   "gagal_unduh": 1,
-  "faktor_terisi": 1495,
-  "lolos_likuiditas": 1423,
-  "lolos_trend_template": 281,
+  "faktor_terisi": 1493,
+  "lolos_likuiditas": 1421,
+  "lolos_trend_template": 275,
   "value_terisi": 1488,
   "quality_terisi": 1435,
   "growth_terisi": 1369,
   "smartmoney_terisi": 1517,
   "cluster_buy": 73,
   "makro": {
-    "rezim": "Risk-off",
+    "rezim": "Netral",
     "guard_aktif": false,
     "alasan": [
-      "SPX 7,345 di bawah MA200 7,357"
+      "SPX di atas MA200 tapi di bawah MA50 7,582"
     ],
     "konteks": [
-      "Breadth 49% di atas MA200"
+      "Breadth 50% di atas MA200"
     ],
-    "spx": 7344.72998046875,
-    "spx_ma50": 7589.606005859375,
-    "spx_ma200": 7356.830812988282,
-    "vix": 21.959999084472656,
-    "breadth_pct_di_atas_ma200": 49.331550802139034,
+    "spx": 7404.2001953125,
+    "spx_ma50": 7582.396005859375,
+    "spx_ma200": 7359.670964355469,
+    "vix": 19.260000228881836,
+    "breadth_pct_di_atas_ma200": 49.531459170013385,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
-      "Quality": 35,
-      "Momentum": 10,
+      "Quality": 30,
+      "Momentum": 25,
       "Value": 20,
-      "Growth": 10,
+      "Growth": 15,
       "SmartMoney": 10,
-      "LowVol": 15
+      "LowVol": 0
     }
   },
   "skor_terisi": 1517,
   "status": {
-    "KURANGI": 718,
-    "PANTAU": 290,
-    "HINDARI": 202,
-    "TAHAN": 165,
-    "AKUMULASI": 128,
-    "TUNGGU-LAPKEU": 14
+    "KURANGI": 713,
+    "PANTAU": 271,
+    "HINDARI": 205,
+    "TAHAN": 163,
+    "AKUMULASI": 144,
+    "TUNGGU-LAPKEU": 21
   },
   "fundamental_diperbarui": "2026-11-29T03:47:29Z",
   "smartmoney_diperbarui": "2026-11-29T03:59:55Z",
-  "durasi_detik": 158.8
+  "durasi_detik": 119.5
 }
