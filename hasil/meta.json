@@ -1,57 +1,57 @@
 {
-  "diperbarui": "2026-12-04T11:05:53Z",
-  "tanggal_data": "2026-12-03",
-  "bar_dibuang_belum_final": "2026-12-04",
+  "diperbarui": "2026-12-05T03:40:49Z",
+  "tanggal_data": "2026-12-04",
+  "bar_dibuang_belum_final": null,
   "bar_ditambal_dari_data_per_jam": null,
-  "sesi_final_terakhir": "2026-12-03",
+  "sesi_final_terakhir": "2026-12-04",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
   "jumlah_emiten": 1517,
   "gagal_unduh": 1,
   "faktor_terisi": 1491,
-  "lolos_likuiditas": 1415,
-  "lolos_trend_template": 296,
+  "lolos_likuiditas": 1412,
+  "lolos_trend_template": 309,
   "value_terisi": 1488,
   "quality_terisi": 1435,
   "growth_terisi": 1369,
   "smartmoney_terisi": 1517,
   "cluster_buy": 73,
   "makro": {
-    "rezim": "Netral",
+    "rezim": "Risk-off",
     "guard_aktif": false,
     "alasan": [
-      "SPX di atas MA200 tapi di bawah MA50 7,569"
+      "SPX 7,297 di bawah MA200 7,367"
     ],
     "konteks": [
-      "Breadth 50% di atas MA200"
+      "Breadth 49% di atas MA200"
     ],
-    "spx": 7405.97998046875,
-    "spx_ma50": 7569.12740234375,
-    "spx_ma200": 7365.08451171875,
-    "vix": 18.459999084472656,
-    "breadth_pct_di_atas_ma200": 49.865951742627345,
+    "spx": 7297.06982421875,
+    "spx_ma50": 7560.986201171875,
+    "spx_ma200": 7367.26041015625,
+    "vix": 21.670000076293945,
+    "breadth_pct_di_atas_ma200": 49.46380697050938,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
-      "Quality": 30,
-      "Momentum": 25,
+      "Quality": 35,
+      "Momentum": 10,
       "Value": 20,
-      "Growth": 15,
+      "Growth": 10,
       "SmartMoney": 10,
-      "LowVol": 0
+      "LowVol": 15
     }
   },
   "skor_terisi": 1517,
   "status": {
-    "KURANGI": 701,
-    "PANTAU": 262,
-    "HINDARI": 209,
-    "TAHAN": 166,
-    "AKUMULASI": 159,
-    "TUNGGU-LAPKEU": 20
+    "KURANGI": 718,
+    "PANTAU": 270,
+    "HINDARI": 210,
+    "TAHAN": 158,
+    "AKUMULASI": 147,
+    "TUNGGU-LAPKEU": 14
   },
   "fundamental_diperbarui": "2026-11-29T03:47:29Z",
   "smartmoney_diperbarui": "2026-11-29T03:59:55Z",
-  "durasi_detik": 174.8
+  "durasi_detik": 123.8
 }
