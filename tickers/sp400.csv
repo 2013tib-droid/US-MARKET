@@ -29,7 +29,7 @@ ARMK,Aramark,Consumer Discretionary,Distributors
 ARW,Arrow Electronics,Information Technology,Technology Distributors
 ARWR,Arrowhead Pharmaceuticals,Health Care,Biotechnology
 ASB,Associated Bank,Financials,Regional Banks
-ASH,Ashland Global,Materials,Diversified Chemicals
+ASH,Ashland Inc.[2],Materials,Diversified Chemicals
 ATI,ATI Inc.,Industrials,Aerospace & Defense
 ATR,AptarGroup,Materials,"Metal, Glass & Plastic Containers"
 AVAV,AeroVironment,Industrials,Aerospace & Defense
@@ -37,7 +37,7 @@ AVNT,Avient,Materials,Specialty Chemicals
 AVT,Avnet,Information Technology,Technology Distributors
 AVTR,Avantor,Health Care,Life Sciences Tools & Services
 AXTA,Axalta,Materials,Specialty Chemicals
-AYI,Acuity Brands,Industrials,Electrical Components & Equipment
+AYI,Acuity Inc.[3],Industrials,Electrical Components & Equipment
 BAH,Booz Allen Hamilton,Industrials,Research & Consulting Services
 BBWI,"Bath & Body Works, Inc.",Consumer Discretionary,Other Specialty Retail
 BC,Brunswick,Consumer Discretionary,Leisure Products
@@ -92,7 +92,7 @@ CRBG,Corebridge Financial,Financials,Asset Management & Custody Banks
 CROX,Crocs,Consumer Discretionary,Footwear
 CRS,Carpenter Technology,Industrials,Industrial Machinery & Supplies & Components
 CRUS,Cirrus Logic,Information Technology,Semiconductors
-CSL,Carlisle Companies,Industrials,Industrial Conglomerates
+CSL,Carlisle Companies,Industrials,Building Products[5]
 CTRE,CareTrust REIT,Real Estate,Health Care REITs
 CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals
 CUBE,CubeSmart,Real Estate,Industrial REITs
@@ -224,7 +224,7 @@ MANH,Manhattan Associates,Information Technology,Application Software
 MAT,Mattel,Consumer Discretionary,Leisure Products
 MEDP,Medpace,Health Care,Life Sciences Tools & Services
 MIDD,Middleby,Industrials,Industrial Machinery & Supplies & Components
-MKSI,MKS Instruments,Information Technology,Semiconductor Materials & Equipment
+MKSI,MKS Inc.[18],Information Technology,Semiconductor Materials & Equipment
 MLI,Mueller Industries,Industrials,Industrial Machinery & Supplies & Components
 MMS,Maximus Inc.,Industrials,Data Processing & Outsourced Services
 MOG-A,Moog Inc.,Industrials,Aerospace & Defense
@@ -271,6 +271,7 @@ OVV,Ovintiv,Energy,Oil & Gas Exploration & Production
 OZK,Bank OZK,Financials,Regional Banks
 PAG,Penske Automotive Group,Consumer Discretionary,Automotive Retail
 PATH,UiPath,Information Technology,Systems Software
+PAYC,"Paycom Software, Inc.",Industrials,Human Resource & Employment Services[25]
 PB,Prosperity Bancshares,Financials,Regional Banks
 PBF,PBF Energy,Energy,Oil & Gas Refining & Marketing
 PCTY,Paylocity,Industrials,Human Resource & Employment Services
@@ -278,7 +279,7 @@ PEGA,Pegasystems,Information Technology,Application Software
 PEN,"Penumbra, Inc.",Health Care,Health Care Equipment
 PFGC,Performance Food Group,Consumer Staples,Food Distributors
 PII,Polaris,Consumer Discretionary,Leisure Products
-PINS,Pinterest,Communication Services,Interactive Home Entertainment
+PINS,Pinterest,Communication Services,Interactive Media & Services[26]
 PK,Park Hotels & Resorts,Real Estate,Hotel & Resort REITs
 PLNT,Planet Fitness,Consumer Discretionary,Leisure Facilities
 PNFP,Pinnacle Financial Partners,Financials,Regional Banks
@@ -298,6 +299,7 @@ RGA,Reinsurance Group of America,Financials,Reinsurance
 RGEN,Repligen,Health Care,Biotechnology
 RGLD,Royal Gold,Materials,Gold
 RH,RH,Consumer Discretionary,Homefurnishing Retail
+RIG,Transocean Ltd.,Energy,Oil & Gas Drilling[29]
 RLI,RLI Corp.,Financials,Property & Casualty Insurance
 RMBS,Rambus,Information Technology,Semiconductors
 RNR,RenaissanceRe,Financials,Reinsurance
@@ -327,7 +329,6 @@ SLGN,Silgan Holdings,Materials,"Metal, Glass & Plastic Containers"
 SLM,SLM Corp,Financials,Consumer Finance
 SMG,Scotts Miracle-Gro Company,Materials,Fertilizers & Agricultural Chemicals
 SMTC,Semtech,Information Technology,Semiconductors
-SN,SharkNinja,Consumer Discretionary,Household Appliances
 SNX,TD Synnex,Information Technology,Technology Distributors
 SOLS,Solstice Advanced Materials,Materials,Specialty Chemicals
 SON,Sonoco,Materials,Paper & Plastic Packaging Products & Materials
@@ -342,7 +343,6 @@ STWD,Starwood Property Trust,Financials,Mortgage REITs
 SUI,Sun Communities,Real Estate,Single-Family Residential REITs
 SWX,Southwest Gas Corp,Utilities,Gas Utilities
 SYNA,Synaptics,Information Technology,Semiconductors
-TCBI,Texas Capital Bancshares,Financials,Regional Banks
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment
 THC,Tenet Health,Health Care,Health Care Facilities
 THG,Hanover Insurance,Financials,Property & Casualty Insurance
@@ -357,6 +357,7 @@ TRU,TransUnion,Industrials,Research & Consulting Services
 TTC,Toro,Industrials,Agricultural & Farm Machinery
 TTEK,Tetra Tech,Industrials,Construction & Engineering
 TTMI,TTM Technologies,Information Technology,Electronic Manufacturing Services
+TXCP,Texas Capital Bancshares,Financials,Regional Banks
 TXNM,TXNM Energy,Utilities,Electric Utilities
 TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants
 UBSI,United Bankshares,Financials,Regional Banks
@@ -367,7 +368,6 @@ UMBF,UMB Financial Corp.,Financials,Regional Banks
 UNM,Unum,Financials,Life & Health Insurance
 USFD,US Foods,Consumer Staples,Food Distributors
 UTHR,United Therapeutics,Health Care,Biotechnology
-VAL,Valaris,Energy,Oil & Gas Drilling
 VC,Visteon,Consumer Discretionary,Automotive Parts & Equipment
 VFC,VF Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 VIAV,Viavi Solutions,Information Technology,Communications Equipment
