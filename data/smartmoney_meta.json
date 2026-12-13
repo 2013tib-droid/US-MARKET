@@ -1,16 +1,16 @@
 {
-  "diperbarui": "2026-12-06T04:14:12Z",
+  "diperbarui": "2026-12-13T10:27:06Z",
   "versi_skema": 4,
-  "jumlah_ticker": 1517,
+  "jumlah_ticker": 1516,
   "jendela_insider_hari": 90,
   "form4": {
-    "filing_baru": 4041,
-    "transaksi_baru": 2883,
+    "filing_baru": 3751,
+    "transaksi_baru": 2458,
     "gagal_daftar_cik": 0,
     "gagal_dokumen": 0
   },
-  "transaksi_disimpan": 55085,
-  "emiten_ada_transaksi_90h": 764,
+  "transaksi_disimpan": 53688,
+  "emiten_ada_transaksi_90h": 772,
   "cluster_buy": [
     "ACN",
     "ADC",
@@ -19,6 +19,7 @@
     "ALNY",
     "AN",
     "ARR",
+    "AVTR",
     "BA",
     "BANC",
     "BBT",
@@ -28,14 +29,15 @@
     "CACC",
     "CAT",
     "CELH",
+    "CLF",
     "COHR",
     "COO",
     "CRC",
     "CRH",
     "CROX",
     "CTVA",
+    "DEI",
     "DKS",
-    "DY",
     "EFC",
     "EGBN",
     "ENOV",
@@ -85,7 +87,8 @@
     "UPBD",
     "UVV",
     "WCC",
-    "WMB"
+    "WMB",
+    "WY"
   ],
   "insider_beli_terbesar": [
     [
@@ -93,12 +96,8 @@
       382.9
     ],
     [
-      "RSG",
-      288.07
-    ],
-    [
       "GPI",
-      161.9
+      138.23
     ],
     [
       "ROL",
@@ -106,11 +105,11 @@
     ],
     [
       "GME",
-      99.0
+      77.3
     ],
     [
       "COHR",
-      51.03
+      52.81
     ],
     [
       "MGM",
@@ -125,26 +124,38 @@
       40.87
     ],
     [
-      "MSM",
-      29.03
+      "NE",
+      35.87
+    ],
+    [
+      "UTI",
+      32.32
     ]
   ],
   "insider_jual_terbesar": [
     [
       "FANG",
-      -3744.92
-    ],
-    [
-      "LFST",
-      -1310.6
+      -3729.6
     ],
     [
       "ITGR",
-      -1212.6
+      -1211.42
+    ],
+    [
+      "LFST",
+      -1084.65
+    ],
+    [
+      "RKT",
+      -600.0
+    ],
+    [
+      "SARO",
+      -452.47
     ],
     [
       "DELL",
-      -707.57
+      -429.18
     ],
     [
       "BLKB",
@@ -155,27 +166,19 @@
       -405.02
     ],
     [
-      "CHYM",
-      -376.54
-    ],
-    [
       "RCL",
       -333.23
     ],
     [
-      "FA",
-      -324.59
-    ],
-    [
-      "NVDA",
-      -300.15
+      "CHYM",
+      -327.17
     ]
   ],
-  "institusi_terisi": 792,
-  "short_terisi": 789,
-  "target_terisi": 784,
-  "target_revisi_terisi": 780,
-  "earnings_terisi": 427,
-  "yahoo_gagal": 171,
-  "durasi_detik": 940.3
+  "institusi_terisi": 852,
+  "short_terisi": 848,
+  "target_terisi": 844,
+  "target_revisi_terisi": 839,
+  "earnings_terisi": 1022,
+  "yahoo_gagal": 0,
+  "durasi_detik": 1474.1
 }
