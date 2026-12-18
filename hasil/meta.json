@@ -1,9 +1,9 @@
 {
-  "diperbarui": "2026-12-17T02:24:08Z",
-  "tanggal_data": "2026-12-16",
+  "diperbarui": "2026-12-18T01:35:03Z",
+  "tanggal_data": "2026-12-17",
   "bar_dibuang_belum_final": null,
-  "bar_ditambal_dari_data_per_jam": null,
-  "sesi_final_terakhir": "2026-12-16",
+  "bar_ditambal_dari_data_per_jam": "2026-12-17: 1503 ticker",
+  "sesi_final_terakhir": "2026-12-17",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
@@ -11,8 +11,8 @@
   "gagal_unduh": 0,
   "faktor_terisi": 1500,
   "lolos_likuiditas": 1414,
-  "lolos_trend_template": 167,
-  "value_terisi": 1488,
+  "lolos_trend_template": 187,
+  "value_terisi": 1489,
   "quality_terisi": 1435,
   "growth_terisi": 1469,
   "smartmoney_terisi": 1514,
@@ -21,16 +21,16 @@
     "rezim": "Risk-off",
     "guard_aktif": false,
     "alasan": [
-      "SPX 6,974 di bawah MA200 7,375"
+      "SPX 7,197 di bawah MA200 7,377"
     ],
     "konteks": [
-      "Breadth 36% di atas MA200"
+      "Breadth 39% di atas MA200"
     ],
-    "spx": 6974.080078125,
-    "spx_ma50": 7460.40658203125,
-    "spx_ma200": 7375.425913085937,
-    "vix": 23.770000457763672,
-    "breadth_pct_di_atas_ma200": 35.86666666666667,
+    "spx": 7196.60009765625,
+    "spx_ma50": 7448.30318359375,
+    "spx_ma200": 7377.061413574219,
+    "vix": 20.3799991607666,
+    "breadth_pct_di_atas_ma200": 38.733333333333334,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
@@ -44,14 +44,14 @@
   },
   "skor_terisi": 1517,
   "status": {
-    "KURANGI": 771,
-    "PANTAU": 356,
-    "HINDARI": 207,
-    "TAHAN": 108,
-    "AKUMULASI": 67,
-    "TUNGGU-LAPKEU": 8
+    "KURANGI": 763,
+    "PANTAU": 347,
+    "HINDARI": 209,
+    "TAHAN": 116,
+    "AKUMULASI": 76,
+    "TUNGGU-LAPKEU": 6
   },
   "fundamental_diperbarui": "2026-12-13T10:02:31Z",
   "smartmoney_diperbarui": "2026-12-13T10:27:06Z",
-  "durasi_detik": 88.6
+  "durasi_detik": 138.2
 }
