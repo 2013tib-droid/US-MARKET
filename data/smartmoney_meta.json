@@ -1,19 +1,18 @@
 {
-  "diperbarui": "2026-12-13T10:27:06Z",
+  "diperbarui": "2026-12-20T02:13:42Z",
   "versi_skema": 4,
-  "jumlah_ticker": 1516,
+  "jumlah_ticker": 1517,
   "jendela_insider_hari": 90,
   "form4": {
-    "filing_baru": 3751,
-    "transaksi_baru": 2458,
+    "filing_baru": 4270,
+    "transaksi_baru": 2993,
     "gagal_daftar_cik": 0,
     "gagal_dokumen": 0
   },
-  "transaksi_disimpan": 53688,
-  "emiten_ada_transaksi_90h": 772,
+  "transaksi_disimpan": 54411,
+  "emiten_ada_transaksi_90h": 801,
   "cluster_buy": [
     "ACN",
-    "ADC",
     "ADEA",
     "ADIG",
     "ALNY",
@@ -28,13 +27,11 @@
     "BXMT",
     "CACC",
     "CAT",
-    "CELH",
+    "CE",
     "CLF",
     "COHR",
-    "COO",
     "CRC",
     "CRH",
-    "CROX",
     "CTVA",
     "DEI",
     "DKS",
@@ -48,16 +45,18 @@
     "FIVN",
     "FUL",
     "FUN",
+    "GBCI",
     "GME",
     "GNL",
     "HBAN",
     "HGV",
+    "HHH",
     "IESC",
     "JBLU",
     "KGS",
     "KMT",
-    "KRMN",
     "LBRT",
+    "LIF",
     "LKQ",
     "LRN",
     "LUMN",
@@ -79,8 +78,8 @@
     "STRA",
     "STWD",
     "TBBK",
+    "TFIN",
     "THRM",
-    "TPL",
     "TRST",
     "TTMI",
     "UMBF",
@@ -96,8 +95,12 @@
       382.9
     ],
     [
+      "DAL",
+      296.32
+    ],
+    [
       "GPI",
-      138.23
+      121.38
     ],
     [
       "ROL",
@@ -109,41 +112,37 @@
     ],
     [
       "COHR",
-      52.81
+      52.56
     ],
     [
       "MGM",
       50.36
     ],
     [
+      "FLG",
+      50.08
+    ],
+    [
       "LRN",
-      49.29
+      49.91
     ],
     [
       "FUN",
       40.87
-    ],
-    [
-      "NE",
-      35.87
-    ],
-    [
-      "UTI",
-      32.32
     ]
   ],
   "insider_jual_terbesar": [
     [
-      "FANG",
-      -3729.6
+      "SYY",
+      -5049.13
     ],
     [
       "ITGR",
-      -1211.42
+      -1207.43
     ],
     [
       "LFST",
-      -1084.65
+      -1088.55
     ],
     [
       "RKT",
@@ -151,34 +150,34 @@
     ],
     [
       "SARO",
-      -452.47
-    ],
-    [
-      "DELL",
-      -429.18
+      -452.48
     ],
     [
       "BLKB",
       -415.17
     ],
     [
+      "CHWY",
+      -400.0
+    ],
+    [
       "TALO",
-      -405.02
+      -391.44
     ],
     [
       "RCL",
       -333.23
     ],
     [
-      "CHYM",
-      -327.17
+      "FA",
+      -324.59
     ]
   ],
-  "institusi_terisi": 852,
-  "short_terisi": 848,
-  "target_terisi": 844,
-  "target_revisi_terisi": 839,
-  "earnings_terisi": 1022,
-  "yahoo_gagal": 0,
-  "durasi_detik": 1474.1
+  "institusi_terisi": 994,
+  "short_terisi": 988,
+  "target_terisi": 983,
+  "target_revisi_terisi": 976,
+  "earnings_terisi": 488,
+  "yahoo_gagal": 522,
+  "durasi_detik": 995.0
 }

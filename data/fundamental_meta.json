@@ -1,14 +1,14 @@
 {
-  "diperbarui": "2026-12-13T10:02:31Z",
+  "diperbarui": "2026-12-20T01:57:06Z",
   "versi_skema": 4,
-  "jumlah_ticker": 1516,
-  "jumlah_cik": 1502,
-  "nonkeuangan": 1255,
+  "jumlah_ticker": 1517,
+  "jumlah_cik": 1503,
+  "nonkeuangan": 1256,
   "inti_terisi_nonkeuangan": {
     "Pendapatan": 1225,
     "Laba": 1235,
     "OCF": 1228,
-    "Aset": 1233,
+    "Aset": 1232,
     "Ekuitas": 1234,
     "Saham": 1235
   },
@@ -39,5 +39,5 @@
     "VGNT",
     "VYLR"
   ],
-  "durasi_detik": 196.9
+  "durasi_detik": 201.4
 }
