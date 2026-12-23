@@ -1,36 +1,36 @@
 {
-  "diperbarui": "2026-12-22T03:21:05Z",
-  "tanggal_data": "2026-12-21",
+  "diperbarui": "2026-12-23T02:19:25Z",
+  "tanggal_data": "2026-12-22",
   "bar_dibuang_belum_final": null,
-  "bar_ditambal_dari_data_per_jam": null,
-  "sesi_final_terakhir": "2026-12-21",
+  "bar_ditambal_dari_data_per_jam": "2026-12-22: 1510 ticker",
+  "sesi_final_terakhir": "2026-12-22",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
-  "jumlah_emiten": 1517,
+  "jumlah_emiten": 1518,
   "gagal_unduh": 0,
-  "faktor_terisi": 1497,
-  "lolos_likuiditas": 1417,
-  "lolos_trend_template": 203,
-  "value_terisi": 1487,
-  "quality_terisi": 1434,
-  "growth_terisi": 1396,
-  "smartmoney_terisi": 1515,
+  "faktor_terisi": 1500,
+  "lolos_likuiditas": 1424,
+  "lolos_trend_template": 206,
+  "value_terisi": 1486,
+  "quality_terisi": 1433,
+  "growth_terisi": 1395,
+  "smartmoney_terisi": 1511,
   "cluster_buy": 75,
   "makro": {
     "rezim": "Risk-off",
     "guard_aktif": false,
     "alasan": [
-      "SPX 7,349 di bawah MA200 7,382"
+      "SPX 7,318 di bawah MA200 7,385"
     ],
     "konteks": [
-      "Breadth 41% di atas MA200"
+      "Breadth 42% di atas MA200"
     ],
-    "spx": 7349.16015625,
-    "spx_ma50": 7429.774990234375,
-    "spx_ma200": 7382.46021484375,
-    "vix": 17.0,
-    "breadth_pct_di_atas_ma200": 41.21576486305945,
+    "spx": 7318.06982421875,
+    "spx_ma50": 7419.99158203125,
+    "spx_ma200": 7385.070612792969,
+    "vix": 17.350000381469727,
+    "breadth_pct_di_atas_ma200": 41.733333333333334,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
@@ -44,13 +44,13 @@
   },
   "skor_terisi": 1516,
   "status": {
-    "KURANGI": 759,
-    "PANTAU": 344,
-    "HINDARI": 210,
-    "TAHAN": 120,
-    "AKUMULASI": 84
+    "KURANGI": 756,
+    "PANTAU": 336,
+    "HINDARI": 205,
+    "TAHAN": 128,
+    "AKUMULASI": 93
   },
   "fundamental_diperbarui": "2026-12-20T01:57:06Z",
   "smartmoney_diperbarui": "2026-12-20T02:13:42Z",
-  "durasi_detik": 113.6
+  "durasi_detik": 119.0
 }
