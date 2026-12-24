@@ -1,36 +1,36 @@
 {
-  "diperbarui": "2026-12-23T02:19:25Z",
-  "tanggal_data": "2026-12-22",
+  "diperbarui": "2026-12-24T02:37:43Z",
+  "tanggal_data": "2026-12-23",
   "bar_dibuang_belum_final": null,
-  "bar_ditambal_dari_data_per_jam": "2026-12-22: 1510 ticker",
-  "sesi_final_terakhir": "2026-12-22",
+  "bar_ditambal_dari_data_per_jam": null,
+  "sesi_final_terakhir": "2026-12-23",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
-  "jumlah_emiten": 1518,
+  "jumlah_emiten": 1517,
   "gagal_unduh": 0,
-  "faktor_terisi": 1500,
-  "lolos_likuiditas": 1424,
-  "lolos_trend_template": 206,
-  "value_terisi": 1486,
-  "quality_terisi": 1433,
-  "growth_terisi": 1395,
-  "smartmoney_terisi": 1511,
+  "faktor_terisi": 1499,
+  "lolos_likuiditas": 1421,
+  "lolos_trend_template": 217,
+  "value_terisi": 1484,
+  "quality_terisi": 1432,
+  "growth_terisi": 1393,
+  "smartmoney_terisi": 1509,
   "cluster_buy": 75,
   "makro": {
     "rezim": "Risk-off",
     "guard_aktif": false,
     "alasan": [
-      "SPX 7,318 di bawah MA200 7,385"
+      "SPX 7,378 di bawah MA200 7,388"
     ],
     "konteks": [
-      "Breadth 42% di atas MA200"
+      "Breadth 43% di atas MA200"
     ],
-    "spx": 7318.06982421875,
-    "spx_ma50": 7419.99158203125,
-    "spx_ma200": 7385.070612792969,
-    "vix": 17.350000381469727,
-    "breadth_pct_di_atas_ma200": 41.733333333333334,
+    "spx": 7378.43994140625,
+    "spx_ma50": 7411.451376953125,
+    "spx_ma200": 7388.055412597656,
+    "vix": 15.680000305175781,
+    "breadth_pct_di_atas_ma200": 42.96197464976651,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
@@ -42,15 +42,15 @@
       "LowVol": 15
     }
   },
-  "skor_terisi": 1516,
+  "skor_terisi": 1515,
   "status": {
-    "KURANGI": 756,
-    "PANTAU": 336,
-    "HINDARI": 205,
-    "TAHAN": 128,
-    "AKUMULASI": 93
+    "KURANGI": 746,
+    "PANTAU": 330,
+    "HINDARI": 206,
+    "TAHAN": 137,
+    "AKUMULASI": 98
   },
   "fundamental_diperbarui": "2026-12-20T01:57:06Z",
   "smartmoney_diperbarui": "2026-12-20T02:13:42Z",
-  "durasi_detik": 119.0
+  "durasi_detik": 75.7
 }
