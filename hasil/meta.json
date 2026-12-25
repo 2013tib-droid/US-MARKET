@@ -1,56 +1,56 @@
 {
-  "diperbarui": "2026-12-24T02:37:43Z",
-  "tanggal_data": "2026-12-23",
+  "diperbarui": "2026-12-25T02:34:48Z",
+  "tanggal_data": "2026-12-24",
   "bar_dibuang_belum_final": null,
   "bar_ditambal_dari_data_per_jam": null,
-  "sesi_final_terakhir": "2026-12-23",
+  "sesi_final_terakhir": "2026-12-24",
   "tertinggal_sesi": false,
   "versi_skema": 4,
   "fase": 4,
   "jumlah_emiten": 1517,
   "gagal_unduh": 0,
-  "faktor_terisi": 1499,
+  "faktor_terisi": 1500,
   "lolos_likuiditas": 1421,
-  "lolos_trend_template": 217,
+  "lolos_trend_template": 237,
   "value_terisi": 1484,
   "quality_terisi": 1432,
   "growth_terisi": 1393,
-  "smartmoney_terisi": 1509,
+  "smartmoney_terisi": 1508,
   "cluster_buy": 75,
   "makro": {
-    "rezim": "Risk-off",
+    "rezim": "Risk-on",
     "guard_aktif": false,
     "alasan": [
-      "SPX 7,378 di bawah MA200 7,388"
+      "SPX di atas MA50 dan MA200, VIX 14.8"
     ],
     "konteks": [
-      "Breadth 43% di atas MA200"
+      "Breadth 45% di atas MA200"
     ],
-    "spx": 7378.43994140625,
-    "spx_ma50": 7411.451376953125,
-    "spx_ma200": 7388.055412597656,
-    "vix": 15.680000305175781,
-    "breadth_pct_di_atas_ma200": 42.96197464976651,
+    "spx": 7430.93017578125,
+    "spx_ma50": 7405.691181640625,
+    "spx_ma200": 7391.331064453125,
+    "vix": 14.819999694824219,
+    "breadth_pct_di_atas_ma200": 45.0,
     "kurva_10y2y": null,
     "spread_hy": null,
     "bobot": {
-      "Quality": 35,
-      "Momentum": 10,
-      "Value": 20,
-      "Growth": 10,
+      "Quality": 25,
+      "Momentum": 30,
+      "Value": 15,
+      "Growth": 20,
       "SmartMoney": 10,
-      "LowVol": 15
+      "LowVol": 0
     }
   },
   "skor_terisi": 1515,
   "status": {
-    "KURANGI": 746,
-    "PANTAU": 330,
+    "KURANGI": 737,
+    "PANTAU": 293,
     "HINDARI": 206,
-    "TAHAN": 137,
-    "AKUMULASI": 98
+    "TAHAN": 146,
+    "AKUMULASI": 135
   },
   "fundamental_diperbarui": "2026-12-20T01:57:06Z",
   "smartmoney_diperbarui": "2026-12-20T02:13:42Z",
-  "durasi_detik": 75.7
+  "durasi_detik": 68.1
 }
