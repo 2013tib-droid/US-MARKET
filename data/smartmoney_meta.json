@@ -1,21 +1,20 @@
 {
-  "diperbarui": "2026-12-20T02:13:42Z",
+  "diperbarui": "2026-12-27T02:49:37Z",
   "versi_skema": 4,
   "jumlah_ticker": 1517,
   "jendela_insider_hari": 90,
   "form4": {
-    "filing_baru": 4270,
-    "transaksi_baru": 2993,
+    "filing_baru": 3244,
+    "transaksi_baru": 1351,
     "gagal_daftar_cik": 0,
     "gagal_dokumen": 0
   },
-  "transaksi_disimpan": 54411,
-  "emiten_ada_transaksi_90h": 801,
+  "transaksi_disimpan": 53747,
+  "emiten_ada_transaksi_90h": 802,
   "cluster_buy": [
     "ACN",
     "ADEA",
     "ADIG",
-    "ALNY",
     "AN",
     "ARR",
     "AVTR",
@@ -34,12 +33,12 @@
     "CRH",
     "CTVA",
     "DEI",
-    "DKS",
     "EFC",
     "EGBN",
     "ENOV",
     "ENPH",
     "ETN",
+    "FBNC",
     "FBRT",
     "FFIN",
     "FIVN",
@@ -50,7 +49,6 @@
     "GNL",
     "HBAN",
     "HGV",
-    "HHH",
     "IESC",
     "JBLU",
     "KGS",
@@ -91,28 +89,28 @@
   ],
   "insider_beli_terbesar": [
     [
-      "LEN",
-      382.9
-    ],
-    [
       "DAL",
       296.32
     ],
     [
-      "GPI",
-      121.38
+      "LEN",
+      246.52
     ],
     [
       "ROL",
       99.91
     ],
     [
-      "GME",
-      77.3
+      "GPI",
+      89.85
     ],
     [
       "COHR",
       52.56
+    ],
+    [
+      "GME",
+      50.5
     ],
     [
       "MGM",
@@ -137,12 +135,28 @@
       -5049.13
     ],
     [
+      "MDLN",
+      -4967.44
+    ],
+    [
       "ITGR",
       -1207.43
     ],
     [
       "LFST",
       -1088.55
+    ],
+    [
+      "LOAR",
+      -914.26
+    ],
+    [
+      "INGM",
+      -670.37
+    ],
+    [
+      "ANT",
+      -632.51
     ],
     [
       "RKT",
@@ -155,29 +169,13 @@
     [
       "BLKB",
       -415.17
-    ],
-    [
-      "CHWY",
-      -400.0
-    ],
-    [
-      "TALO",
-      -391.44
-    ],
-    [
-      "RCL",
-      -333.23
-    ],
-    [
-      "FA",
-      -324.59
     ]
   ],
-  "institusi_terisi": 994,
-  "short_terisi": 988,
-  "target_terisi": 983,
-  "target_revisi_terisi": 976,
-  "earnings_terisi": 488,
-  "yahoo_gagal": 522,
-  "durasi_detik": 995.0
+  "institusi_terisi": 1066,
+  "short_terisi": 1059,
+  "target_terisi": 1055,
+  "target_revisi_terisi": 1040,
+  "earnings_terisi": 507,
+  "yahoo_gagal": 450,
+  "durasi_detik": 803.5
 }

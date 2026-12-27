@@ -1,16 +1,16 @@
 {
-  "diperbarui": "2026-12-20T01:57:06Z",
+  "diperbarui": "2026-12-27T02:36:13Z",
   "versi_skema": 4,
   "jumlah_ticker": 1517,
-  "jumlah_cik": 1503,
-  "nonkeuangan": 1256,
+  "jumlah_cik": 1507,
+  "nonkeuangan": 1257,
   "inti_terisi_nonkeuangan": {
-    "Pendapatan": 1225,
-    "Laba": 1235,
-    "OCF": 1228,
-    "Aset": 1232,
-    "Ekuitas": 1234,
-    "Saham": 1235
+    "Pendapatan": 1229,
+    "Laba": 1238,
+    "OCF": 1232,
+    "Aset": 1235,
+    "Ekuitas": 1237,
+    "Saham": 1238
   },
   "going_concern": [
     "ECHO",
@@ -33,11 +33,12 @@
     "HONA",
     "MBGL",
     "MFP",
+    "MSGR",
     "NAVI",
     "SKT",
     "SPCX",
     "VGNT",
     "VYLR"
   ],
-  "durasi_detik": 201.4
+  "durasi_detik": 210.9
 }
