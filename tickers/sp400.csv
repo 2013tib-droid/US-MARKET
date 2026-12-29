@@ -198,7 +198,6 @@ JEF,Jefferies,Financials,Multi-Sector Holdings
 JHX,James Hardie Industries,Materials,Construction Materials
 JLL,Jones Lang LaSalle,Real Estate,Real Estate Services
 KBH,KB Home,Consumer Discretionary,Homebuilding
-KBR,"KBR, Inc.",Industrials,Diversified Support Services
 KD,Kyndryl,Information Technology,IT Consulting & Other Services
 KEX,Kirby Corporation,Industrials,Marine Transportation
 KNF,Knife River Corporation,Materials,Construction Materials
@@ -219,6 +218,7 @@ LOPE,Grand Canyon Education,Consumer Discretionary,Education Services
 LPX,Louisiana-Pacific,Industrials,Building Products
 LSCC,Lattice Semiconductor,Information Technology,Semiconductors
 LSTR,Landstar System,Industrials,Cargo Ground Transportation
+LTH,"Life Time, Inc.",Consumer Discretionary,Leisure Facilities
 M,Macy's,Consumer Discretionary,Broadline Retail
 MANH,Manhattan Associates,Information Technology,Application Software
 MAT,Mattel,Consumer Discretionary,Leisure Products
@@ -303,7 +303,6 @@ RIG,Transocean,Energy,Oil & Gas Drilling[29]
 RLI,RLI Corp.,Financials,Property & Casualty Insurance
 RMBS,Rambus,Information Technology,Semiconductors
 RNR,RenaissanceRe,Financials,Reinsurance
-ROIV,Roivant Sciences,Health Care,Biotechnology
 RPM,RPM International,Materials,Specialty Chemicals
 RRC,Range Resources,Energy,Oil & Gas Exploration & Production
 RRX,Regal Rexnord,Industrials,Electrical Components & Equipment
@@ -336,6 +335,7 @@ SPXC,SPX Technologies,Industrials,Industrial Machinery & Supplies & Components
 SR,Spire,Utilities,Gas Utilities
 SSB,South State Bank,Financials,Regional Banks
 SSD,Simpson Manufacturing,Industrials,Building Products
+SSNC,SS&C Technologies,Industrials,Research & Consulting Services
 ST,Sensata Technologies,Industrials,Electrical Components & Equipment
 STAG,STAG Industrial,Real Estate,Industrial REITs
 STRL,Sterling Infrastructure,Industrials,Construction & Engineering
@@ -344,6 +344,7 @@ SUI,Sun Communities,Real Estate,Single-Family Residential REITs
 SWX,Southwest Gas Corp,Utilities,Gas Utilities
 SYNA,Synaptics,Information Technology,Semiconductors
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment
+TGTX,TG Therapeutics,Health Care,Biotechnology
 THC,Tenet Health,Health Care,Health Care Facilities
 THG,Hanover Insurance,Financials,Property & Casualty Insurance
 THO,Thor Industries,Consumer Discretionary,Leisure Products
@@ -384,7 +385,6 @@ WCC,WESCO International,Industrials,Trading Companies & Distributors
 WEX,WEX Inc.,Financials,Transaction & Payment Processing Services
 WFRD,Weatherford International,Energy,Oil & Gas Equipment & Services
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances
 WING,Wingstop,Consumer Discretionary,Restaurants
 WLK,Westlake Corporation,Materials,Specialty Chemicals
 WMG,Warner Music Group,Communication Services,Movies & Entertainment
